@@ -1,12 +1,5 @@
 hello guys...., how are you ???
 
-<<<<<<< HEAD
-
-
-hello guys.....
-how are you
-jjnfklkjvnlkdfnblkjlk
-=======
 1. git init  
 2. git remote add origin "your repository link
 3. git status
@@ -15,4 +8,4 @@ jjnfklkjvnlkdfnblkjlk
 6. git commit 
 7. git brach origin main
 8. git push -u origin main
->>>>>>> main
+
